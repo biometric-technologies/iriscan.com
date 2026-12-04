@@ -117,7 +117,7 @@
 <li><b>Encoding.</b> The ring of the iris is unwrapped into a strip and filtered; the phase of the filter response becomes a 4,096-bit iris code. The template takes about one kilobyte, and the eye image cannot be rebuilt from it.</li>
 <li><b>Matching.</b> Two codes are compared bit by bit, allowing for a tilted head. Codes of different eyes disagree on about half of their bits, codes of the same eye on far fewer, and the threshold between the two decides the match.</li>
 </ol>
-<p>Each step and its parameters are documented in the open; we explain them in plain words in <a href="/post/how-does-iris-recognition-work">How iris recognition works</a> and in technical detail in <a href="/post/open-source-biometric-sdk-android-ios-jvm">our article about the SDK</a>.</p>
+<p>Each step and its parameters are documented in the open; we explain them in plain words in <a href="/post/how-does-iris-recognition-work">How iris recognition works</a> and in technical detail in the <a href="https://github.com/biometric-technologies/biometric-sdk#how-it-works">SDK documentation</a>.</p>
 
 <h2>Why iris, and why open</h2>
 <p>Iris is the biometric that holds up best when a register grows. A 1:N search compares every new person with everyone already enrolled, so the chance of a false match grows with the size of the register, and iris codes of different people sit very close to pure chance. Capture is contactless, it works for farmers and manual workers whose fingerprints are worn, and the iris does not change with age the way a face does.</p>
