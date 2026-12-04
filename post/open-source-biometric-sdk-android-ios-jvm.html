@@ -129,7 +129,7 @@
 <li><strong>The JVM</strong> on Linux, macOS (including Apple Silicon) and Windows, for servers and desktop applications. Iris and fingerprints run anywhere Java does. Face operations need TensorFlow Lite's native libraries, which require Ubuntu 22.04, Debian 12 or another recent Linux, macOS 15, or Windows; on older Linux servers a container based on a recent distribution works, as the README explains.</li>
 </ul>
 <pre><code>// Android or JVM, Gradle
-implementation("net.iriscan:biometric-sdk-android:0.7.0")   // or biometric-sdk-jvm
+implementation("net.iriscan:biometric-sdk-android:&lt;version&gt;")   // or biometric-sdk-jvm
 
 val sdk = BiometricSdkFactory.getInstance()!!
 val eye = sdk.io().readImage(bytes)
