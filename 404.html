@@ -5,11 +5,11 @@
 .e404{min-height:78vh;display:flex;align-items:center}
 .e404 .wrap{text-align:center}
 .eye404{width:min(400px,86vw);height:auto;display:block;margin:0 auto 1rem;overflow:visible}
-.eye404 .look{animation:look 7s ease-in-out infinite;transform-origin:200px 150px}
+.eye404 .look{animation:look 40s ease-in-out infinite;transform-origin:200px 150px}
 .eye404 .tear{opacity:0;transform-box:fill-box;transform-origin:50% 0;animation:tear 3.6s cubic-bezier(.5,0,.8,1) infinite}
 .eye404 .t2{animation-delay:1.8s}
 @keyframes tear{0%{opacity:0;transform:translateY(-6px) scale(.4)}15%{opacity:1;transform:translateY(0) scale(1)}35%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(95px) scale(.85)}}
-@keyframes look{0%,18%{transform:translate(0,0)}26%,40%{transform:translate(-22px,8px)}50%,62%{transform:translate(18px,6px)}72%,100%{transform:translate(0,0)}}
+@keyframes look{0%,100%{transform:translate(0,0)}25%{transform:translate(-4px,1.5px)}50%{transform:translate(1px,3px)}75%{transform:translate(4px,1px)}}
 .e404 h1{font-size:clamp(3rem,10vw,5.5rem);margin:.2rem 0;letter-spacing:.06em}
 .e404 p{color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.eye404 .look,.eye404 .tear{animation:none}.eye404 .tear{opacity:1}.eye404 .t2{display:none}}
