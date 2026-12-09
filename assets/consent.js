@@ -1,10 +1,21 @@
 /* Cookie consent and analytics for www.iriscan.com.
    Cloudflare Web Analytics sets no cookies and runs for everyone.
-   Google Analytics loads only after the visitor accepts. */
+   Google Analytics:
+   - visitors in the EU/EEA, the UK and Switzerland (and anyone whose time zone is unknown) are asked
+     first, and GA loads only after "Accept";
+   - everyone else gets GA from the first visit and a notice with "Opt out", as Google does on its
+     own sites. The region is read from the browser's time zone, like the currency (currency.js). */
 (function () {
-  var GA_ID = 'G-YL74MQQ1SR';     // Google Analytics 4 measurement ID, e.g. 'G-XXXXXXXXXX'
+  var GA_ID = 'G-YL74MQQ1SR';     // Google Analytics 4 measurement ID
   var CF_TOKEN = 'f89a9f45080e4acd8270363247924fef';  // Cloudflare Web Analytics site token
-  var KEY = 'ck-consent';
+  var KEY = 'ck-consent';         // 'granted' | 'denied' | 'noticed'
+
+  // EU and EEA (with outermost regions), the UK and Crown dependencies, Switzerland, and the
+  // European microstates in their customs or currency areas.
+  var ASK = /^(Europe\/(Amsterdam|Andorra|Athens|Belfast|Berlin|Bratislava|Brussels|Bucharest|Budapest|Busingen|Copenhagen|Dublin|Gibraltar|Guernsey|Helsinki|Isle_of_Man|Jersey|Lisbon|Ljubljana|London|Luxembourg|Madrid|Malta|Mariehamn|Monaco|Nicosia|Oslo|Paris|Prague|Riga|Rome|San_Marino|Sofia|Stockholm|Tallinn|Vaduz|Vatican|Vienna|Vilnius|Warsaw|Zagreb|Zurich)|Asia\/(Nicosia|Famagusta)|Atlantic\/(Azores|Canary|Faroe|Madeira|Reykjavik)|Arctic\/Longyearbyen|America\/(Cayenne|Guadeloupe|Marigot|Martinique|St_Barthelemy)|Indian\/(Mayotte|Reunion))$/;
+  var tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  var mustAsk = !tz || ASK.test(tz);
 
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); localStorage.removeItem('ck-ok'); } catch (e) {} }
@@ -44,12 +55,21 @@
   }
 
   var bar = document.getElementById('ckbar');
+  var yes = bar && document.getElementById('ckyes'), no = bar && document.getElementById('ckno');
   function show() { if (bar) bar.hidden = false; }
   function hide() { if (bar) bar.hidden = true; }
 
+  // Outside the regions that require consent the same bar is a notice: "OK" and "Opt out".
+  if (bar && !mustAsk) {
+    var text = bar.querySelector('span');
+    if (text) text.innerHTML = 'We use Google Analytics cookies to count visits. <a href="/privacy#cookies">Privacy</a>';
+    bar.setAttribute('aria-label', 'Cookie notice');
+    if (yes) yes.textContent = 'OK';
+    if (no) no.textContent = 'Opt out';
+  }
+
   if (bar) {
-    var yes = document.getElementById('ckyes'), no = document.getElementById('ckno');
-    if (yes) yes.onclick = function () { set('granted'); hide(); loadGA(); };
+    if (yes) yes.onclick = function () { set(mustAsk ? 'granted' : 'noticed'); hide(); loadGA(); };
     if (no) no.onclick = function () {
       set('denied'); hide(); clearGACookies();
       if (gaLoaded) location.reload();
@@ -57,10 +77,15 @@
   }
 
   var choice = get();
-  if (choice === 'granted') loadGA();
-  else if (choice !== 'denied' && GA_ID) show();
+  if (mustAsk) {
+    if (choice === 'granted') loadGA();
+    else if (choice !== 'denied' && GA_ID) show();
+  } else if (choice !== 'denied') {
+    loadGA();
+    if (choice !== 'granted' && choice !== 'noticed' && GA_ID) show();
+  }
 
-  // "Cookie settings" link in the footer reopens the banner
+  // "Cookie settings" link in the footer reopens the bar
   var foot = document.querySelector('footer ul.foot-legal');
   if (foot && bar && GA_ID) {
     var li = document.createElement('li'), a = document.createElement('a');
