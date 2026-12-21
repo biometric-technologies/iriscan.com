@@ -5,8 +5,8 @@
 <script>if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/(index)?\.html$/,"")+location.search+location.hash)</script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Biometric Identity Verification System | Iriscan</title>
-<meta name="description" content="Biometric identity verification uses unique characteristics such as facial features, fingerprints, or voice patterns to verify a person's identity.">
+<title>Biometric Identity Verification System: Face, Iris and Fingerprint | Iriscan</title>
+<meta name="description" content="How to build biometric identity verification into onboarding or service visits: face on the phone, iris at the desk, offline checks and liveness.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&family=Open+Sans:wght@400;600;700&family=Raleway:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -18,11 +18,12 @@
 <link rel="canonical" href="https://www.iriscan.com/biometrics-identity-verification-system">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Iriscan">
-<meta property="og:title" content="Biometric Identity Verification System | Iriscan">
-<meta property="og:description" content="Biometric identity verification uses unique characteristics such as facial features, fingerprints, or voice patterns to verify a person's identity.">
+<meta property="og:title" content="Biometric Identity Verification System: Face, Iris and Fingerprint | Iriscan">
+<meta property="og:description" content="How to build biometric identity verification into onboarding or service visits: face on the phone, iris at the desk, offline checks and liveness.">
 <meta property="og:url" content="https://www.iriscan.com/biometrics-identity-verification-system">
 <meta property="og:image" content="https://www.iriscan.com/assets/img/blog/blue-grey-eye-closeup.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you check a selfie against a passport or ID card photo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes: the face match compares a selfie with a photo taken from the document or the digital credential. We do not check whether the document itself is genuine (its security features or chip); for that, combine our match with a document verification service or a check by your staff."}}, {"@type": "Question", "name": "Do we need special hardware?", "acceptedAnswer": {"@type": "Answer", "text": "For face, no: any phone or webcam will do. For iris, a near-infrared scanner from about $45 that plugs into a laptop or an Android tablet; see USB iris scanners."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The SDK verifies on the device without a connection, and the Edge service keeps an encrypted local copy so enrollment desks keep working when the network is down."}}, {"@type": "Question", "name": "How accurate is it?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the camera, the people and the size of the register, so we set the threshold during a pilot on your own images. Iris separates people far better than face, which is why we recommend it wherever a scanner is practical."}}, {"@type": "Question", "name": "Do you do voice or behavioural biometrics?", "acceptedAnswer": {"@type": "Answer", "text": "No. We work with face, iris and fingerprint templates, the traits that identity registers and onboarding are built on."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The SDK is free under GPL-3.0, with a commercial licence for closed-source apps. The cloud starts at $99 a month for up to 25,000 people with a 14-day trial, and installations on your servers are licensed per person per year. See pricing."}}]}</script>
 </head>
 <body class="centered">
 <header>
@@ -83,85 +84,61 @@
   </div>
 </header>
 <section class="hero"><div class="wrap">
-<h1>Biometric Identity Verification System</h1>
-<figure style="margin-top:1rem"><img src="assets/img/blog/blue-grey-eye-closeup.jpg" alt="Close-up of a human iris" width="1200" height="750" loading="lazy"><figcaption class="credit">Photo: <a href="https://unsplash.com/@victorfreitas?utm_source=iriscan&amp;utm_medium=referral" rel="nofollow noopener">Victor Freitas</a> / <a href="https://unsplash.com/?utm_source=iriscan&amp;utm_medium=referral" rel="nofollow noopener">Unsplash</a></figcaption></figure>
+<h1>Biometric identity verification</h1>
+<p class="lead">Verification answers one question: is this the person they claim to be? This page is about building that check into a real process: which trait to use, where the check runs, how to stop someone cheating it, and what we supply. If you first want to know how iris compares with face and fingerprint in general, start with <a href="/iris-recognition">what is iris recognition</a>.</p>
+<p><a class="btn" href="/get-started">Tell us about your process</a> <a class="btn ghost" href="/iris-recognition-sdk">For developers: the SDK</a></p>
 </div></section>
 <section><div class="wrap prose">
-<h2>What is Biometric Identity Verification?</h2>
-<p>Biometric identity verification is a security protocol that uses unique characteristics or biometric identifiers such as facial features, fingerprints, or voice patterns to verify a person's identity. With a biometric identity verification system, you can ensure that the person accessing your services or systems is indeed the individual they claim to be.</p>
-<h2>The Power of Biometric Verification</h2>
-<p>In today's digital environment, identity theft, and fraud are growing concerns. Traditional identity verification methods like passwords or PINs are easily susceptible to breaches. In contrast, biometric verification provides a high level of security by using distinctive physical or behavioral characteristics that are difficult to replicate or forge.</p>
-<p>Biometric verification can be done through different means, including fingerprint, and facial recognition systems, voice and iris recognition. These biometric features are unique to each individual, making biometric verification one of the most reliable methods of identifying individuals.</p>
-<h2>Diving Deeper: Biometric Verification System</h2>
-<p>A biometric verification system is a technology that uses biometrics to verify an individual's identity. This process often involves the automated recognition of an individual's unique biological or morphological identifiers. In this context, biometric systems can be utilized for various applications, from security systems for military operations and police forensics to civil identification and migration control.</p>
-<p>Biometric verification systems typically compare the biometrics being presented with the data stored in a database. If the two sets of data match, the system confirms that the person submitting the data is the same person whose data is stored in the identity verification system itself.</p>
-<h2>Common Types of Biometric Verification</h2>
-<p>Different biometric verification types offer varying levels of security and convenience. Some of the most common forms of biometric credentials include:</p>
+
+<h2 id="both">Verification needs identification first</h2>
+<p>A check at the counter is only as good as the record behind it. If the same person could enroll twice under two names, each of those identities will pass verification perfectly. So most programs do two different things:</p>
 <ul>
-<li>Fingerprint Recognition: One of the oldest and most widely used biometric technologies, fingerprints are unique patterns found on an individual's fingers to verify their identity. With advanced fingerprint sensors, it has become a quick and reliable method for identification systems.</li>
-<li>Facial Recognition: Using facial recognition technology, these systems analyze facial characteristics to verify an identity. Facial recognition systems use AI algorithms to analyze distinct facial patterns and features, which vary widely among individuals, providing high accuracy.</li>
-<li>Voice Recognition: Voice biometrics is used to identify a person by their unique voice characteristics. This type of biometric verification is gaining popularity due to its non-contact nature and the increasing use of voice-controlled systems.</li>
-<li>Iris Scanning: Iris scans offer one of the highest levels of security among biometric technologies. This is because the iris, the colored part of the eye, has a highly complex pattern that is unique to each individual and extremely difficult to forge or alter.</li>
+<li><b>Once, at enrollment: identification (1:N).</b> The new person is compared with everyone already registered, so nobody gets a second identity. This is <a href="/iris-deduplication">de-duplication</a>.</li>
+<li><b>At every visit after that: verification (1:1).</b> The person gives a card, a phone number or an ID number, and the system compares them with that one record only. It is fast, works on modest hardware and can run offline.</li>
 </ul>
-<h2>Multimodal Biometric Systems: Enhancing Security and Accuracy</h2>
-<p>Multimodal biometric systems combine two or more biometric verification methods. By leveraging multiple biometric sources, these systems increase security and improve the identification process accuracy by mitigating the limitations of single-source biometric solution. In multimodal biometrics, commonly combined methods include fingerprint, facial recognition or voice recognition, and iris scanning.</p>
-<h2>The Biometric Authentication Process</h2>
-<p>Authentication is an identity verification process that involves the validation of data. Unlike identification, which seeks to identify an individual, authentication verifies if the person is who they claim to be. The authentication is typically done by comparing biometric features of the captured data with the data stored in the system. If the biometric characteristics match, the system authenticates the person's identity.</p>
-<h2>Biometrics for Identification</h2>
-<p>Identification goes a step further than verification. While verification confirms that the person is who they claim to be, identification compares their individual characteristics and their biometrics against a database to determine their identity, even if they don't claim one. This capability is widely used by law enforcement agencies and government bodies such as the FBI to identify individuals in criminal forensics.</p>
-<h2>How Can Biometrics Be Used to Verify and Protect Identity?</h2>
-<p>Biometric verification provides a highly secure and user-friendly solution for identity protection. Here's how biometrics can help in verifying and safeguarding identities:</p>
-<p>Combatting Identity Theft and Fraud: Biometric features, being unique for each individual, is almost impossible to forge or steal, making biometric verification a reliable deterrent against identity theft and fraud.</p>
-<p>Simplifying the Authentication: Biometrics eliminates the need for remembering passwords or carrying physical identity documents. Instead, a simple scan or image can validate an identity.</p>
-<p>Boosting Security in Digital Platforms: In the digital age, where data breaches are rampant, biometric authentication fortifies the security of online platforms. By integrating online biometric verification, businesses can safeguard user data and instill confidence in their customers.</p>
-<p>Enhancing Customer Onboarding Process: Companies, especially in the finance sector, can streamline their customer onboarding process by implementing biometric security. By simply capturing a customer's biometrics, businesses can verify the customer's identity quickly and accurately, making the onboarding process faster and more efficient.</p>
-<h2>Verifying Your Biometric Data</h2>
-<p>Biometric verification is typically handled by a specialized biometrics agency or through self-service platforms that offer biometric verification services. Verifying biometrics involves capturing biometric information, such as a fingerprint or facial scan, and comparing it with stored data for a match. If a match is found, the biometric verification is successful, confirming that the person is indeed who they claim to be.</p>
-<figure><img src="assets/img/biometric-converter-browser-demo.jpg" alt="Iriscan biometric converter running in the browser: fingerprint image and ISO/IEC 19794-2 template" loading="lazy"><figcaption>The <a href="/biometric-data-interchange#demo">biometric converter demo</a>: fingerprint image to ISO/IEC 19794-2 template, in the browser.</figcaption></figure>
-<h2>Biometric ID Verification</h2>
-<p>Biometric ID verification is a process that uses a person's data to verify their identity documents, such as passports, driver's licenses, or ID cards. This is typically used when there is a need to confirm that an identity document belongs to the person presenting it. Biometric ID verification enhances the security of transactions and interactions by making it difficult for individuals to use fake identities.</p>
-<h2>Two kinds of biometric traits</h2>
-<p><b>Physical traits</b> are measured from the body: fingerprints, face, iris, palm and finger veins, hand geometry. They change little over the years, which makes them the basis of identity registers and border checks. DNA belongs here too, but it is a laboratory test, not a check at a desk.</p>
-<p><b>Behavioral traits</b> are measured from what a person does: voice, signature dynamics, typing rhythm, gait. They are convenient for continuous authentication but vary more from day to day, so they rarely serve alone to establish who someone is.</p>
-<h2>Key Differences Between Biometric Identification and Verification</h2>
-<p>While both identification and verification are used to authenticate a person's identity, the two processes differ in a few key ways:</p>
-<p>Verification: This is a 1:1 process where an individual's data is compared to the specific data stored in a system. It answers, "Are you who you claim you are?"</p>
-<p>Identification: This is a 1:N process where an individual's data is compared to all data stored in a system. It answers the question, "Who are you?"</p>
-<h2>The Future is Biometric</h2>
-<p>Biometric identity verification systems are a powerful tool in today's world, providing a secure, user-friendly, and effective solution for identity verification. As more sectors adopt this technology, its impact on reducing identity fraud and enhancing security is becoming increasingly apparent. From law enforcement agencies and federal bureaus to businesses conducting customer onboarding, biometrics is becoming an indispensable part of identity verification.</p>
-<p>The implementation of biometric verification systems not only enhances security but also streamlines operations and improves customer experience. In addition, with the rise of digital platforms and increasing cyber-attack threats, these systems provide a robust and reliable line of defense, instilling confidence in customers and partners.</p>
-<p>So, whether you are a business seeking to safeguard customer data, a financial institution aiming to simplify the customer onboarding process, or a government agency looking to increase security and reduce identity theft, investing in a robust biometric identity verification system is a forward-looking step.</p>
-<p>Embrace the future with biometric verification. Enhance your security, increase your efficiency, and give your users the peace of mind they deserve.</p>
-<p>Tell us whom you need to verify, how many people and on what hardware, and we will propose a setup.</p>
-<h2>Key Takeaways</h2>
+
+<h2 id="setups">Four setups that cover most cases</h2>
+<div class="sol-cards">
+<div class="sol-card"><h3>Selfie against an ID photo</h3><p>For remote onboarding and digital wallets. The person takes a selfie, and the app compares it with the photo in their credential or ID document, on the phone itself. No scanner is needed. This is how our face match works in <a href="/mosip">Inji Wallet</a>, MOSIP&rsquo;s reference wallet. The weak point is cheating with someone else&rsquo;s photo, so it needs a liveness check (see below).</p></div>
+<div class="sol-card"><h3>Enroll once, verify at every visit</h3><p>For branches, clinics and distribution points. An operator scans the person&rsquo;s irises at enrollment, the system checks for duplicates, and at each later visit one scan confirms the person in about a second. Iris works for people whose fingerprints are worn and is hard to fake. A USB scanner costs from about $45, and our Edge service keeps working when the connection drops.</p></div>
+<div class="sol-card"><h3>Iris at enrollment, face on the phone</h3><p>For lenders and programs with field agents. Each person is enrolled once by iris at a branch or by an agent with a scanner, which closes the door to duplicate identities. Routine checks later use face on the agent&rsquo;s or the customer&rsquo;s phone, with iris kept for disputed cases and high-value transactions.</p></div>
+<div class="sol-card"><h3>Keeping fingerprints you already have</h3><p>Many registers hold fingerprint templates from earlier systems. Our <a href="/biometric-data-interchange">converter</a> reads and converts ISO/IEC 19794-2 and ANSI INCITS 378 templates, so an existing fingerprint gallery stays usable next to face and iris instead of being thrown away.</p></div>
+</div>
+
+<h2 id="where">Where the check runs</h2>
+<div class="tbl"><table>
+<tr><th></th><th>On the device</th><th>On your servers</th><th>In our cloud</th></tr>
+<tr><td data-label="">Best for</td><td data-label="On the device">1:1 checks in an app or at a desk</td><td data-label="On your servers">National registers, data that must stay in the country</td><td data-label="In our cloud">Getting started quickly; 1:N search without running servers</td></tr>
+<tr><td data-label="">Offline</td><td data-label="On the device">Yes</td><td data-label="On your servers">Within your network</td><td data-label="In our cloud">Needs a connection; the Edge service keeps the desk working offline</td></tr>
+<tr><td data-label="">Where biometric data lives</td><td data-label="On the device">On the phone or the desk computer</td><td data-label="On your servers">In your data centre</td><td data-label="In our cloud">In a separate gallery for your organization</td></tr>
+<tr><td data-label="">What it costs</td><td data-label="On the device">SDK free under GPL-3.0; <a href="/commercial-license">commercial licence</a> for closed apps</td><td data-label="On your servers">Licence per person in the register per year</td><td data-label="In our cloud">From $99 a month for up to 25,000 people (<a href="/pricing">pricing</a>)</td></tr>
+</table></div>
+<p>Most real systems mix them: enrollment and the duplicate search run where the register is, and everyday 1:1 checks run on the device.</p>
+
+<h2 id="cheating">Stopping someone from cheating the check</h2>
+<p>A verification system has to assume that someone will try to pass as another person. With face, the easy attack is a printed photo or a picture on a screen, so a face check needs liveness detection. Our SDK includes a passive liveness check against printed and on-screen photos. It is not a certified presentation attack detection, and we are still improving it against replayed video. Where someone has a strong reason to cheat, keep an operator watching the capture, or use iris with a scanner, which is much harder to fool. If your rules require certified detection, ask for products tested to ISO/IEC 30107-3.</p>
+<p>The other half of the protection is the record itself: enroll both eyes, check every enrollment for duplicates, and keep images in standard formats so the register can be re-checked with a better algorithm later. Why that last point matters is explained in <a href="/iris-recognition#data">what gets stored, and who controls it</a>.</p>
+
+<h2 id="supply">What we supply</h2>
 <ul>
-<li>Biometric identity verification uses unique biological characteristics to verify a person's identity.</li>
-<li>Common types of biometric verification include fingerprint recognition, facial recognition, voice recognition, and iris scanning.</li>
-<li>Biometric verification systems can mitigate identity fraud and theft risks, provide an efficient customer onboarding process, and boost security in digital platforms.</li>
-<li>Biometric authentication validates an individual's biometrics, while identification identifies an individual by comparing their data with a database.</li>
-<li>Investing in a robust biometric identity verification system is a forward-looking step toward a safer and more secure future.</li>
+<li><b><a href="/iris-recognition-sdk">Biometric SDK</a></b>: face matching with a liveness check, and iris enrollment and matching, for Android, iOS, the JVM and React Native. Open source; runs without a network.</li>
+<li><b><a href="/iris-recognition-software">Iris cloud and Edge service</a></b>: enrollment with a duplicate check, 1:N search and 1:1 verification as an API, with a local service for the scanner at the desk.</li>
+<li><b><a href="/biometric-data-interchange">Biometric data conversion</a></b>: fingerprint templates between ISO and ANSI formats, in the browser or as a service.</li>
+<li><b><a href="/services">Integration</a></b>: we connect the check to your onboarding, loan, claims or distribution system and train your staff.</li>
 </ul>
-<figure><img src="assets/img/fingerprint-pattern-dark.jpg" alt="Fingerprint pattern" loading="lazy"></figure>
-<h2>Frequently Asked Questions</h2>
-<p>1. What is biometric identity verification? Biometric identity verification is a process that uses unique biological characteristics to verify a person's identity.</p>
-<p>2. What are examples of biometric identity checks? Examples of biometric identity checks include fingerprint recognition, facial recognition, voice recognition, and iris scanning.</p>
-<p>3. How can biometrics be used to verify and protect identity? Biometrics can be used to verify and protect identity by providing a high level of security, combating identity fraud and theft, simplifying the authentication process, and boosting security in digital platforms.</p>
-<p>4. What is a biometric system used for? A biometric system is used to verify an individual's identity using their unique biological or morphological identifiers.</p>
-<p>5. What is biometric verification? Biometric verification is a process where an individual's biometrics is compared to specific biometrics stored in a system to confirm their identity.</p>
-<p>6. What is an example of a biometric check? An example of a biometric check is a fingerprint scan, where an individual's fingerprint is scanned and compared with the stored fingerprint data to verify their identity.</p>
-<p>7. What are the biometric verification types? Types of biometric verification include fingerprint recognition, facial recognition, voice recognition, and iris scanning.</p>
-<p>8. How is biometric authentication done? Biometric authentication is done by capturing the biometric data such as fingerprint or facial scan and comparing it with the stored data for a match.</p>
-<p>9. How is biometrics used for identification? Biometrics is used for identification by comparing a person's biometric data against a database to determine their identity, even if they don't claim one.</p>
-<p>10. What is a biometric verification system? A biometric verification system is a technology that uses biometric data to verify an individual's identity.</p>
-<p>11. What are the four types of biometrics authentication? The four types of authentication are physiological biometrics, behavioral biometrics, morphological biometrics, and biological biometrics.</p>
-<p>12. What is an example of a biometric authentication system? An example of a biometric authentication system could be a smartphone's facial recognition system that verifies the user's identity by comparing the live facial data with the stored data.</p>
-<p>13. What is the difference between biometric identification and verification system? Biometric identification involves comparing an individual's biometric data with all data stored in a system (1:N matching). Verification, on the other hand, compares the data with a specific set of stored data to confirm a claimed identity (1:1 matching).</p>
-<p>14. What is biometric ID verification? Biometric ID verification is a process that uses a person's biometric data to verify their identity documents, such as passports, driver's licenses, or ID cards.</p>
-<p>15. What is an example of a biometric ID? Examples of biometric ID include a fingerprint scan, facial scan, or iris scan linked to an individual's identity in a secure system.</p>
-<p>16. What is the difference between identification and verification? The difference lies in the process: verification compares a person's biometric data with a specific set of stored data (1:1 matching) to confirm a claimed identity, while identification compares the data with all data in the system (1:N matching) to determine their identity, even if they don't claim one.</p>
-<p>17. How is biometric identification done? Biometric identification is made by capturing a person's biometric data, such as a fingerprint or facial scan, and comparing it with all stored data in a system to determine their identity.</p>
-<h2>Get in Touch</h2>
-<p>Tell us about your process and the people you need to verify, and we will answer the same day with a proposed setup.</p>
+
+<h2 id="faq">Questions</h2>
+<div class="sol-cards">
+<div class="sol-card"><h3>Can you check a selfie against a passport or ID card photo?</h3><p>Yes: the face match compares a selfie with a photo taken from the document or the digital credential. We do not check whether the document itself is genuine (its security features or chip); for that, combine our match with a document verification service or a check by your staff.</p></div>
+<div class="sol-card"><h3>Do we need special hardware?</h3><p>For face, no: any phone or webcam will do. For iris, a near-infrared scanner from about $45 that plugs into a laptop or an Android tablet; see <a href="/iris-scanners">USB iris scanners</a>.</p></div>
+<div class="sol-card"><h3>Does it work offline?</h3><p>Yes. The SDK verifies on the device without a connection, and the Edge service keeps an encrypted local copy so enrollment desks keep working when the network is down.</p></div>
+<div class="sol-card"><h3>How accurate is it?</h3><p>It depends on the camera, the people and the size of the register, so we set the threshold during a pilot on your own images. Iris separates people far better than face, which is why we recommend it wherever a scanner is practical.</p></div>
+<div class="sol-card"><h3>Do you do voice or behavioural biometrics?</h3><p>No. We work with face, iris and fingerprint templates, the traits that identity registers and onboarding are built on.</p></div>
+<div class="sol-card"><h3>What does it cost?</h3><p>The SDK is free under GPL-3.0, with a commercial licence for closed-source apps. The cloud starts at $99 a month for up to 25,000 people with a 14-day trial, and installations on your servers are licensed per person per year. See <a href="/pricing">pricing</a>.</p></div>
+</div>
+
+<h2>Get in touch</h2>
+<p>Tell us whom you need to verify, how many people, where and on what hardware, and we will answer the same day with a proposed setup.</p>
 <p style="margin-top:1rem"><a class="btn" href="/get-started">Contact us</a></p>
 </div></section>
 <footer>
