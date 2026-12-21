@@ -130,7 +130,7 @@
 </div>
 
 <h2>The effect starts before the first match</h2>
-<p>Why did repayment grow in Malawi? The lender did not share data with anyone. Borrowers simply knew that this lender would recognize them under any name, so a default could not be left behind by coming back as someone else. The researchers found that the riskiest borrowers took smaller loans and diverted less of the inputs the loans were meant for. Ghana's national health insurer described the same mechanism: an official called its biometric system psychologically a deterrent. A scan at application is a clear signal to the borrower, and this effect does not depend on the size of the database.</p>
+<p>A scan at application changes behaviour before any duplicate is found: borrowers who know the lender will recognize them under any name stop treating a default as something they can leave behind. A <a href="/post/biometric-credit-bureau">randomized trial in Malawi</a> measured it, and the <a href="/post/enhancing-security-the-advantages-of-biometric-verification#deterrent">guide for lenders</a> explains what it means for onboarding.</p>
 
 <h2>What you get</h2>
 <div class="sol-cards">
@@ -152,7 +152,7 @@
 
 <h2>Deployment</h2>
 <div class="sol-cards two">
-<div class="sol-card"><h3>Hardware</h3><p>Single-eye <a href="/iris-scanners">USB iris scanners</a> from about $50, dual-iris cameras for branches, rugged <a href="/post/biosid-biometric-mobile-enrollment-and-verification-tablet-device">BIOSID</a> tablets for the field. Face on any smartphone.</p></div>
+<div class="sol-card"><h3>Hardware</h3><p>Single-eye <a href="/iris-scanners">USB iris scanners</a> from about $45, dual-iris cameras for branches, rugged <a href="/post/biosid-biometric-mobile-enrollment-and-verification-tablet-device">BIOSID</a> tablets for the field. Face on any smartphone.</p></div>
 <div class="sol-card"><h3>Where the data lives</h3><p>Our <a href="https://docs.iriscan.com/cloud-api">Cloud Iris API</a> for a quick start, or the same matcher on your servers if regulation requires data to stay in the country. Iris and face images are stored in ISO formats, so any other vendor can build its own templates from them, and you are not tied to us.</p></div>
 </div>
 
@@ -160,9 +160,9 @@
 <p>We recommend a short pilot: enroll a few thousand existing borrowers at several agents and run de-duplication against them. In a few weeks you get the number of duplicate identities among the borrowers enrolled, the false rejection rate on your own population and hardware, and the cost per check. New applicants are enrolled at the same time; the effect on repayment shows only after a full repayment cycle, so compare it later. This gives you the business case before any large investment.</p>
 
 <h2>Next: a shared check between lenders</h2>
-<p>Fraudsters move between lenders, and one lender's database cannot see that. When several lenders use the same identification, they can ask "does this person have an open loan elsewhere?" without exchanging names, photos or iris images. In the EU-funded <a href="/post/web3-biometric-bureau-verifiable-credit-history">INGRESS project</a> we built a prototype of it: a biometric bureau that issues verifiable credentials bound to a person, and a credit bureau that keeps loan records. It makes sense once several lenders in a market take part, and the template enrolled in your pilot is the same one it will use.</p>
+<p>Fraudsters move between lenders, and one lender&rsquo;s database cannot see that. When several lenders use the same identification, they can ask &ldquo;does this person have an open loan elsewhere?&rdquo; without exchanging names, photos or iris images. We built a prototype of this in the EU-funded INGRESS project; the <a href="/post/biometric-credit-bureau">biometric credit bureau</a> article explains the model. It makes sense once several lenders in a market take part, and the template enrolled in your pilot is the same one it will use.</p>
 
-<figure class="sol-fig"><img src="/assets/img/biometric-credit-bureau-flow.svg?v=11" alt="Biometric credit bureau flow between the bureau, the borrower and the lender" loading="lazy"><figcaption>The next step: a shared bureau lets lenders check authorized credit attributes, such as open loans, without exchanging biometric images or borrower names.</figcaption></figure>
+<figure class="sol-fig"><img src="/assets/img/biometric-credit-bureau-flow.svg?v=11" alt="Biometric credit bureau flow between the bureau, the borrower and the lender" loading="lazy"><figcaption>Who holds what in a shared bureau: the bureau, the borrower and the lender.</figcaption></figure>
 
 <aside class="cta">
 <h3>Losing money to repeat borrowers under new names?</h3>
