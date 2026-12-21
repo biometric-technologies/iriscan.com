@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/(index)?\.html$/,"")+location.search+location.hash)</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is Iris Recognition? How It Works, Accuracy, Safety and Cost | Iriscan</title>
+<meta name="description" content="Iris recognition explained: how it works, how accurate and safe it is, how it compares with face and fingerprint, what it costs and where it is used.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&family=Open+Sans:wght@400;600;700&family=Raleway:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&family=Open+Sans:wght@400;600;700&family=Raleway:wght@400;500&display=swap" rel="stylesheet"></noscript>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css?v=20261106c">
+<link rel="preload" as="image" href="/assets/img/iriscan-particle-wave-background.webp" fetchpriority="high">
+<link rel="canonical" href="https://www.iriscan.com/iris-recognition">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Iriscan">
+<meta property="og:title" content="What Is Iris Recognition? How It Works, Accuracy, Safety and Cost | Iriscan">
+<meta property="og:description" content="Iris recognition explained: how it works, how accurate and safe it is, how it compares with face and fingerprint, what it costs and where it is used.">
+<meta property="og:url" content="https://www.iriscan.com/iris-recognition">
+<meta property="og:image" content="https://www.iriscan.com/assets/img/blog/blue-grey-eye-closeup.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Iris Recognition?", "description": "Iris recognition explained: how it works, how accurate and safe it is, how it compares with face and fingerprint, what it costs and where it is used.", "datePublished": "2026-09-14", "dateModified": "2026-12-21", "author": {"@type": "Person", "name": "Artem Poliakov", "jobTitle": "CEO, Iriscan", "url": "https://www.iriscan.com"}, "publisher": {"@type": "Organization", "name": "Biometric Technologies OÜ", "url": "https://www.iriscan.com"}, "image": "https://www.iriscan.com/assets/img/blog/blue-grey-eye-closeup.jpg", "mainEntityOfPage": "https://www.iriscan.com/iris-recognition", "about": {"@type": "Thing", "name": "Iris recognition", "sameAs": "https://en.wikipedia.org/wiki/Iris_recognition"}}</script>
+<style>
+.article .daugman-intro{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:2rem;align-items:start;max-width:820px;margin:1.4rem auto 2rem}
+.article figure.daugman-portrait{width:100%;max-width:430px;margin:0}
+.article .daugman-portrait img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:10px}
+.article .daugman-portrait .credit{text-align:left}
+.article .daugman-copy{min-width:0}
+.article .daugman-copy>p:first-child{margin-top:0}
+.article .daugman-copy p{text-align:left}
+.article .daugman-copy h2{text-align:left;margin-top:1.6rem}
+@media(max-width:900px){.article .daugman-intro{grid-template-columns:minmax(0,1fr);gap:1.6rem}.article figure.daugman-portrait{margin:0 auto}}
+.article table td:first-child{color:#fff;font-weight:500}
+@media(max-width:700px){.article table,.article tbody,.article tr,.article td{display:block;width:100%}.article thead{display:none}.article tr{border:1px solid var(--line);border-radius:8px;margin:0 0 .9rem;padding:.4rem 0;background:#141518}.article td{border:0;padding:.35rem .9rem}.article td[data-label]::before{content:attr(data-label);display:block;font-size:.75rem;letter-spacing:.03em;text-transform:uppercase;color:var(--label);margin-bottom:.1rem}}
+</style>
+</head>
+<body class="post-page">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><svg class="brand-icon" viewBox="37.65 43.294 511.585 511.598" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="293.44" cy="299.1" r="136" fill="#fff"/><path d="M536.34 219.06c-21.16 64.09-66.99 116.98-126.25 147.41-1.93-39.3-12.98-78.7-33.99-115.1-21.01-36.38-49.62-65.68-82.65-86.98-56-36.11-124.74-49.37-190.87-35.61C181.54 40.09 314.45 15.9 421.32 77.6c24.26 14 45.35 31.37 63.03 51.2 23.61 26.48 41.15 57.31 51.99 90.26z" fill="#5cc8ff"/><path d="M176.78 366.45c-3.29 66.55 19.62 132.7 64.57 183.09-25.98-5.39-51.55-14.96-75.79-28.96C58.7 458.9 13.21 331.71 50.51 218.98c5.39-16.31 12.52-32.31 21.45-47.76 8.92-15.46 19.2-29.62 30.62-42.44 66.13-13.75 134.87-.5 190.87 35.61-33.06 21.3-61.66 50.57-82.67 86.98-21.02 36.4-32.07 75.81-34 115.08z" fill="#1c77c3"/><path d="M514.93 426.97c-37.9 65.68-100.54 108.15-169.36 122.51-33.97 7.09-69.46 7.32-104.22.06-44.95-50.39-67.86-116.54-64.57-183.09 34.99 17.97 74.64 28.1 116.66 28.1s81.67-10.13 116.64-28.08c59.27-30.43 105.1-83.32 126.25-147.41 22 66.76 16.51 142.25-21.4 207.91z" fill="#0a328f"/></svg><span>IRISCAN</span></a>
+    <input type="checkbox" id="navtoggle">
+    <label class="burger" for="navtoggle" role="button" tabindex="0" aria-controls="site-menu" aria-expanded="false" aria-label="Open navigation">&#9776;</label>
+    <nav class="menu" id="site-menu" aria-label="Main">
+      <div class="has-sub">
+        <a href="/solutions/fintech">Solutions</a>
+        <div class="sub">
+          <a href="/solutions/fintech">Lenders &amp; microfinance</a>
+          <a href="/solutions/health-insurance">Health insurance</a>
+          <a href="/solutions/healthcare">Hospitals &amp; clinics</a>
+          <a href="/solutions/humanitarian">NGOs &amp; aid programs</a>
+          <a href="/solutions/government">Elections &amp; public registers</a>
+          <a href="/mosip">Iriscan for MOSIP</a>
+          <a href="/solutions/data-migration">Database migration</a>
+        </div>
+      </div>
+      <div class="has-sub">
+        <a href="/iris-recognition-software">Products</a>
+        <div class="sub">
+          <a href="/iris-recognition-software">Iris recognition software</a>
+          <a href="/iris-deduplication">Iris de-duplication (1:N)</a>
+          <a href="/iris-recognition-sdk">Iris recognition SDK &amp; API</a>
+          <a href="/commercial-license">Commercial licence</a>
+          <a href="/biometrics-identity-verification-system">Identity verification system</a>
+          <a href="/biometric-data-interchange">Biometric data conversion</a>
+          <a href="/services">Consulting &amp; integration</a>
+        </div>
+      </div>
+      <div class="has-sub">
+        <a href="/post/vista-iris-cameras-compared">Devices</a>
+        <div class="sub">
+          <a href="/iris-scanners">USB iris scanners</a>
+          <a href="/post/vista-iris-cameras-compared">Compare iris cameras</a>
+          <a href="/post/biosid-biometric-mobile-enrollment-and-verification-tablet-device">BIOSID tablet</a>
+          <a href="/post/vista-fa2-single-iris-face-camera">Vista FA2</a>
+          <a href="/post/vista-ey2-dual-iris-and-face-camera">Vista EY2</a>
+          <a href="/post/vista-ey2-02-ey2p-dual-iris-face-camera">Vista EY2-02 (EY2P)</a>
+          <a href="/post/vista-ey2h-handheld-dual-iris-camera">Vista EY2H</a>
+        </div>
+      </div>
+      <a href="/pricing">Pricing</a>
+      <div class="has-sub">
+        <a href="/blog">Resources</a>
+        <div class="sub">
+          <a href="/iris-recognition">What is iris recognition</a>
+          <a href="/blog">Blog</a>
+          <a href="https://docs.iriscan.com/">Documentation</a>
+          <a href="https://github.com/biometric-technologies">Open source on GitHub</a>
+        </div>
+      </div>
+      <a class="btn" href="/get-started">Contact us</a>
+    </nav>
+  </div>
+</header>
+<div class="article-outer"><article class="article">
+<div class="meta-top"><span>Dec 21, 2026 &middot; 8 min read</span></div>
+<h1>What Is Iris Recognition?</h1>
+<p class="lead">Iris recognition identifies a person by the texture of the iris, the coloured ring around the pupil. A scanner photographs the eye in near-infrared light, software turns the texture into a code of a few thousand bits, and the code is compared with codes recorded earlier. This page is the overview: what the technology does, how well, for whom and at what cost. Where a topic has its own detailed page, the section says so and stops; <a href="#guide">the guide at the end</a> lists which page answers which question.</p>
+
+<figure><img src="/assets/img/blog/blue-grey-eye-closeup.jpg" alt="Close-up of a human iris" width="1200" height="750"><figcaption>In visible light the iris shows its colour. Scanners use near-infrared light, where the structure shows even in very dark eyes. Photo: <a href="https://unsplash.com/@victorfreitas?utm_source=iriscan&amp;utm_medium=referral" rel="nofollow noopener">Victor Freitas</a> / <a href="https://unsplash.com/?utm_source=iriscan&amp;utm_medium=referral" rel="nofollow noopener">Unsplash</a></figcaption></figure>
+
+<h2 id="what">Two jobs: verification and identification</h2>
+<p>Everything else on this page depends on which of the two you need.</p>
+<ul>
+<li><b>Verification (1:1)</b> answers &ldquo;is this the person they claim to be?&rdquo; A returning patient, a borrower at repayment or a worker at a gate is compared with their own record.</li>
+<li><b>Identification (1:N)</b> answers &ldquo;who is this?&rdquo; or &ldquo;is this person already registered?&rdquo; A new applicant is compared with everyone enrolled. Used to stop people registering twice under different names, it is called <a href="/iris-deduplication">de-duplication</a>.</li>
+</ul>
+<p>Iris does both, but programs choose it above all for 1:N, because its accuracy holds up as the database grows into millions.</p>
+
+<h2 id="how">How it works, in four steps</h2>
+<ol>
+<li><b>Capture.</b> The scanner lights the eye with near-infrared light and takes a grayscale image. In this light even a dark-brown iris shows its crypts, furrows and rings, so eye colour plays no role.</li>
+<li><b>Segmentation.</b> Software finds the pupil and the outer edge of the iris and masks what is not iris: eyelids, lashes, reflections.</li>
+<li><b>Encoding.</b> The ring is unwrapped into a rectangle and filtered, and the signs of the filter responses become the iris code.</li>
+<li><b>Matching.</b> Two codes are compared by counting the bits that differ. Codes of different eyes differ in about half of their bits, codes of the same eye in far fewer, and a threshold between the two decides the match.</li>
+</ol>
+<p>Each step has parameters that decide accuracy. <a href="/post/how-does-iris-recognition-work">How iris recognition works</a> goes through them one by one, with diagrams.</p>
+
+<h2 id="compare">Iris, face or fingerprint?</h2>
+<p>Identity programs choose among these three, and the strongest combine them.</p>
+<table>
+<thead><tr><th></th><th>Iris</th><th>Face</th><th>Fingerprint</th></tr></thead>
+<tbody>
+<tr><td>Contact</td><td data-label="Iris">None; the eye is a few centimetres to half a metre from the scanner, depending on the model</td><td data-label="Face">None, at any distance a camera can see</td><td data-label="Fingerprint">The finger touches the sensor</td></tr>
+<tr><td>Hardware</td><td data-label="Iris">Near-infrared scanner, from about $45</td><td data-label="Face">Any camera, including a phone</td><td data-label="Fingerprint">Fingerprint sensor, cheap and widespread</td></tr>
+<tr><td>Over a lifetime</td><td data-label="Iris">Stable after early childhood</td><td data-label="Face">Changes with age, weight, beard and glasses</td><td data-label="Fingerprint">Wears down with manual work and age</td></tr>
+<tr><td>Identical twins</td><td data-label="Iris">Told apart: even the left and right eye of one person have unrelated codes</td><td data-label="Face">Often confused</td><td data-label="Fingerprint">Told apart</td></tr>
+<tr><td>Searching millions (1:N)</td><td data-label="Iris">Strongest: false matches stay rare as the database grows</td><td data-label="Face">Weaker: look-alikes and relatives cause false hits</td><td data-label="Fingerprint">Strong with several fingers, weaker when prints are worn</td></tr>
+<tr><td>Main weakness</td><td data-label="Iris">Needs a dedicated scanner</td><td data-label="Face">A face is easy to photograph, so it needs liveness checks</td><td data-label="Fingerprint">Prints can be lifted from surfaces; sensors need cleaning</td></tr>
+</tbody>
+</table>
+<p>India's Aadhaar records ten fingerprints, both irises and a face; a lender can enroll a borrower once by iris and verify later by face on a phone. Retina scanning, often confused with iris, is a different technique: it mapped the blood vessels at the back of the eye, needed the eye close to an eyepiece and is rare today. How each modality becomes a template, and why the template format decides whether you can ever change supplier, is in <a href="/post/biometric-authentication">Biometric authentication: modalities, templates and lock-in</a>.</p>
+
+<h2 id="accuracy">How accurate is it?</h2>
+<p>Accurate enough that the largest registers rely on it, and the reason is statistical. Codes of two different eyes behave like independent coin tosses: they agree on about half of their bits, with a very narrow spread. John Daugman confirmed this on <a href="https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-635.pdf" target="_blank" rel="noopener">200 billion comparisons</a> from the UAE border database, and NIST has measured commercial matchers in its <a href="https://www.nist.gov/publications/irex-i-performance-iris-recognition-algorithms-standard-images" target="_blank" rel="noopener">IREX</a> evaluations. The narrow spread lets a system set a strict threshold and still accept most genuine attempts.</p>
+<p>How close a real deployment comes to this depends on two things in your hands. Most errors start at capture: blur, a half-closed eye, a glance to the side. And enrolling both eyes cuts false matches by orders of magnitude. The figures for your register depend on the scanner, the people and the size of the database, so the threshold is set on your own images. How to set it, and why 1:N needs a stricter threshold than 1:1, is in <a href="/post/iris-authentication-a-biometric-security-solution">Iris authentication: how accurate it is and how to tune it</a>.</p>
+
+<h2 id="safety">Is it safe for the eyes?</h2>
+<p>Yes. No laser is involved. An iris scanner is a camera with near-infrared LEDs, similar in power to the night illumination of a security camera or a TV remote. The light levels are limited by the eye-safety standard IEC 62471, the capture lasts a second or two, and nothing touches the eye.</p>
+
+<h2 id="who">Who it works for</h2>
+<p>Almost everyone. Glasses are usually fine, although the person may need to tilt the head to move a reflection off the iris. Clear contact lenses are fine too; patterned cosmetic lenses are not, because they print a fake texture over the real one. People with some eye conditions, such as aniridia, certain cataract surgeries or severe nystagmus, may not be enrollable, so every system needs a fallback such as face or fingerprint.</p>
+<p>Iris helps exactly where fingerprints fail: farmers, manual workers and older people often have worn prints, but their irises are intact. This is one reason humanitarian agencies and national ID programs add iris to fingerprints. Children can be enrolled from about two or three years old, mostly limited by how long they keep still. With a cooperative person, enrollment takes two to five seconds per eye; dual-iris cameras capture both eyes at once.</p>
+
+<h2 id="spoofing">Can it be fooled?</h2>
+<p>It is harder than with most biometrics. An iris cannot be lifted from a glass like a fingerprint, and a usable image needs a close, sharp shot of the eye, not a photo from social media. Known attacks use printed iris images, patterned contact lenses and replayed video. Scanners counter them with presentation attack detection: the pupil's reaction to light, reflections in the right places, the texture of a real cornea. If deliberate attacks are part of your risk, ask for detection tested to ISO/IEC 30107-3. The spoofing section of <a href="/post/iris-authentication-a-biometric-security-solution">the accuracy article</a> has more.</p>
+
+<h2 id="cost">What you need, and what it costs</h2>
+<p><b>A scanner.</b> Single-eye USB scanners cost from about $45 to about $190 and plug into a laptop, a tablet or an Android phone. Dual-iris cameras for busy desks cost more and capture both eyes at once. A phone's own camera is not enough: it has no near-infrared light and does not resolve the iris well, which is why phone apps use face recognition instead. Which model to choose and where to buy it: <a href="/iris-scanners">USB iris scanners</a>.</p>
+<p><b>Software</b> that stores the codes and searches them. It can run as a cloud service, on your own servers or inside an app on the device. Matching is cheap in computing terms: comparing codes is bit counting, and a single CPU core manages about a million comparisons per second. What our software does and the three ways to run it: <a href="/iris-recognition-software">Iris recognition software</a>.</p>
+<p><b>Running cost.</b> With our cloud, $99 a month covers up to 25,000 people, and a small business with one scanner spends roughly $1,250 to $1,400 in the first year. Prices for larger registers, the starter kit and the pilot are on <a href="/pricing">Pricing</a>.</p>
+
+<h2 id="data">What gets stored, and who controls it</h2>
+<p>A well-designed system stores iris codes, kept apart from names and other personal data. The photo of the eye cannot be restored from a code. Researchers have, however, synthesized iris images from codes that a matcher accepts, so the codes still need the protection of biometric data. In the EU and the UK, iris data used to identify people is special-category data under the GDPR. Some programs also keep the original images, to re-process them with a better algorithm later; that is a decision to take deliberately, with encryption and a defined retention period.</p>
+<p>Whatever you keep, keep it in standard formats: ISO/IEC 19794-6 or its successor 39794-6 for iris images. A template in a vendor's own format can be read only by that vendor's matcher, and leaving means enrolling everyone again. If you are already in that position, see <a href="/solutions/data-migration">database migration</a>.</p>
+
+<h2 id="uses">Where it is used</h2>
+<ul>
+<li><b>National ID and population registers.</b> Aadhaar uses iris with fingerprints to de-duplicate more than a billion residents of India; many newer programs build on <a href="/mosip">MOSIP</a>. See <a href="/post/the-power-of-the-eye-iris-identification">Iris identification at national scale</a>.</li>
+<li><b>Borders.</b> The UAE has screened arriving travellers by iris since the early 2000s; Daugman kept a <a href="https://www.cl.cam.ac.uk/~jgd1000/deployments.html" target="_blank" rel="noopener">list of deployments</a>.</li>
+<li><b>Humanitarian aid.</b> UNHCR and WFP register refugees and deliver food and cash by iris. See <a href="/post/biometrics-in-the-humanitarian-sector">biometrics in the humanitarian sector</a> and <a href="/solutions/humanitarian">NGOs and aid programs</a>.</li>
+<li><b>Lending.</b> Microfinance institutions stop one person borrowing under several names. See <a href="/solutions/fintech">lenders and microfinance</a>.</li>
+<li><b>Health.</b> Insurers and hospitals keep one member per card and one record per patient. See <a href="/solutions/health-insurance">health insurance</a> and <a href="/solutions/healthcare">hospitals and clinics</a>.</li>
+</ul>
+
+<h2 id="history">Where it came from</h2>
+<div class="daugman-intro">
+<figure class="daugman-portrait"><img src="/assets/img/blog/john-daugman-portrait.jpg" alt="John Daugman, inventor of the iris recognition algorithm" width="430" height="630" loading="lazy"><figcaption class="credit">John Daugman. Photo source: <a href="https://www.invent.org/inductees/john-g-daugman" target="_blank" rel="noopener">National Inventors Hall of Fame (United States)</a>.</figcaption></figure>
+<div class="daugman-copy">
+<p>The idea that the iris could identify a person was patented in 1987 by two American ophthalmologists, Leonard Flom and Aran Safir, but they had no method to do it. The method came from John Daugman, a computer scientist at the University of Cambridge. In 1993 he showed that the textures of two different irises behave like independent random patterns, so the share of disagreeing bits between two iris codes tells with very high confidence whether they come from the same eye.</p>
+<p>His patent was licensed through IriScan Inc. of New Jersey to camera makers around the world. We have no connection to that company; we chose our name independently. Iris codes compared by counting differing bits remain the basis of almost every large deployment.</p>
+<p>John Daugman died in June 2024. Every iris system in use today, ours included, stands on his work.</p>
+</div>
+</div>
+
+<h2 id="guide">Which page answers which question</h2>
+<p>The site has several pages about iris recognition. Each answers one question:</p>
+<table>
+<thead><tr><th>If you want to know</th><th>Read</th></tr></thead>
+<tbody>
+<tr><td data-label="If you want to know">How the algorithm turns an eye image into bits, step by step</td><td data-label="Read"><a href="/post/how-does-iris-recognition-work">How iris recognition works</a></td></tr>
+<tr><td data-label="If you want to know">How accurate it will be for your register, how to set the threshold, how spoofing is stopped</td><td data-label="Read"><a href="/post/iris-authentication-a-biometric-security-solution">Iris authentication: accuracy and tuning</a></td></tr>
+<tr><td data-label="If you want to know">How face, fingerprint and iris templates differ, and why the format decides supplier lock-in</td><td data-label="Read"><a href="/post/biometric-authentication">Biometric authentication: modalities, templates and lock-in</a></td></tr>
+<tr><td data-label="If you want to know">Whether iris suits a national ID or population register, and what such programs really pay</td><td data-label="Read"><a href="/post/the-power-of-the-eye-iris-identification">Iris identification at national scale</a></td></tr>
+<tr><td data-label="If you want to know">How a lender stops one person borrowing under several names</td><td data-label="Read"><a href="/post/enhancing-security-the-advantages-of-biometric-verification">Biometric verification against identity fraud</a></td></tr>
+<tr><td data-label="If you want to know">Which scanner to buy, and where</td><td data-label="Read"><a href="/iris-scanners">USB iris scanners</a></td></tr>
+<tr><td data-label="If you want to know">What our software does and how to run it</td><td data-label="Read"><a href="/iris-recognition-software">Iris recognition software</a></td></tr>
+<tr><td data-label="If you want to know">What it costs</td><td data-label="Read"><a href="/pricing">Pricing</a></td></tr>
+<tr><td data-label="If you want to know">Open-source code for your own app</td><td data-label="Read"><a href="/iris-recognition-sdk">Iris recognition SDK and API</a></td></tr>
+</tbody>
+</table>
+
+<p class="byline-bottom">Artem Poliakov, CEO of Iriscan.</p>
+
+<aside class="cta">
+<h3>Planning an iris deployment?</h3>
+<p>We help to choose scanners, set up enrollment stations with the <a href="https://docs.iriscan.com/edge">Edge service</a>, which works offline, and connect them to your database or ours. The best start is a small pilot with real numbers.</p>
+<p class="cta-kit">Buy a <a href="/iris-scanners">supported USB iris scanner</a> yourself and <a href="/get-started?interest=trial">request a 14-day trial</a>, or let us ship everything: the <a href="/pricing#starter">$590 starter kit</a> has a scanner, three months of the cloud and setup.</p>
+<p><a class="btn" href="/get-started?interest=pilot">Plan a pilot</a> <a class="btn ghost" href="/iris-scanners">See devices</a></p>
+</aside>
+</article></div>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-id">
+      <a class="brand" href="/"><svg class="brand-icon" viewBox="37.65 43.294 511.585 511.598" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="293.44" cy="299.1" r="136" fill="#fff"/><path d="M536.34 219.06c-21.16 64.09-66.99 116.98-126.25 147.41-1.93-39.3-12.98-78.7-33.99-115.1-21.01-36.38-49.62-65.68-82.65-86.98-56-36.11-124.74-49.37-190.87-35.61C181.54 40.09 314.45 15.9 421.32 77.6c24.26 14 45.35 31.37 63.03 51.2 23.61 26.48 41.15 57.31 51.99 90.26z" fill="#5cc8ff"/><path d="M176.78 366.45c-3.29 66.55 19.62 132.7 64.57 183.09-25.98-5.39-51.55-14.96-75.79-28.96C58.7 458.9 13.21 331.71 50.51 218.98c5.39-16.31 12.52-32.31 21.45-47.76 8.92-15.46 19.2-29.62 30.62-42.44 66.13-13.75 134.87-.5 190.87 35.61-33.06 21.3-61.66 50.57-82.67 86.98-21.02 36.4-32.07 75.81-34 115.08z" fill="#1c77c3"/><path d="M514.93 426.97c-37.9 65.68-100.54 108.15-169.36 122.51-33.97 7.09-69.46 7.32-104.22.06-44.95-50.39-67.86-116.54-64.57-183.09 34.99 17.97 74.64 28.1 116.66 28.1s81.67-10.13 116.64-28.08c59.27-30.43 105.1-83.32 126.25-147.41 22 66.76 16.51 142.25-21.4 207.91z" fill="#0a328f"/></svg><span>IRISCAN</span></a>
+      <p class="foot-addr">Biometric Technologies O&Uuml;<br>Ahtri 12, 10151 Tallinn, Estonia<br><a href="mailto:info@iriscan.com">info@iriscan.com</a></p>
+      <p class="socials">
+        <a href="https://www.linkedin.com/company/iriscan" aria-label="LinkedIn"><img loading="lazy" decoding="async" src="/assets/img/social-linkedin.png" alt="Iriscan LinkedIn company profile"></a>
+        <a href="https://www.facebook.com/iriscan.net/" aria-label="Facebook"><img loading="lazy" decoding="async" src="/assets/img/social-facebook.png" alt="Iriscan Facebook page"></a>
+        <a href="https://twitter.com/IriscanNet" aria-label="X"><img loading="lazy" decoding="async" src="/assets/img/social-x.png" alt="Iriscan on X"></a>
+      </p>
+      <p class="copyright">&copy; 2019&ndash;<span class="yr">2026</span> Biometric Technologies O&Uuml;</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <div><p class="foot-h">Products</p><ul>
+        <li><a href="/iris-deduplication">Iris de-duplication</a></li>
+        <li><a href="/iris-recognition-sdk">Biometric SDK</a></li>
+        <li><a href="/biometric-data-interchange">Data conversion</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+      </ul></div>
+      <div><p class="foot-h">Company</p><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="https://docs.iriscan.com/">Documentation</a></li>
+        <li><a href="https://github.com/biometric-technologies">GitHub</a></li>
+      </ul></div>
+      <div class="foot-legal-col"><p class="foot-h">Legal</p><ul class="foot-legal">
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="/eula">EULA</a></li>
+        <li><a href="/commercial-license">Commercial licence</a></li>
+      </ul></div>
+    </nav>
+  </div>
+</footer>
+<div id="ckbar" hidden role="dialog" aria-label="Cookie consent"><span>Allow analytics cookies? <a href="/privacy#cookies">Privacy</a></span><button id="ckno">Decline</button><button id="ckyes">Accept</button></div>
+<script>(function(){var y=document.querySelectorAll('.yr');for(var i=0;i<y.length;i++)y[i].textContent=new Date().getFullYear();})();</script>
+<script src="/assets/currency.js?v=4" defer></script>
+<script src="/assets/nav.js" defer></script>
+<script src="/assets/consent.js?v=2" defer></script>
+</body></html>

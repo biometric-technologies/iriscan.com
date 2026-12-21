@@ -73,6 +73,7 @@
       <div class="has-sub">
         <a href="/blog">Resources</a>
         <div class="sub">
+          <a href="/iris-recognition">What is iris recognition</a>
           <a href="/blog">Blog</a>
           <a href="https://docs.iriscan.com/">Documentation</a>
           <a href="https://github.com/biometric-technologies">Open source on GitHub</a>
@@ -88,6 +89,7 @@
 <figure class="hero-photo"><img src="../assets/img/blog/golden-iris-macro.jpg" alt="Macro photo of a golden-brown iris" width="1200" height="750"><figcaption class="credit">Photo: <a href="https://unsplash.com/@budanovamrus?utm_source=iriscan&amp;utm_medium=referral" rel="nofollow noopener">Maria Budanova</a> / <a href="https://unsplash.com/?utm_source=iriscan&amp;utm_medium=referral" rel="nofollow noopener">Unsplash</a></figcaption></figure>
 
 <p class="lead">How does a machine recognize a person by the eye? The approach has not changed much since John Daugman described it in the 1990s, and our Cloud Iris API follows it too. The system takes a near-infrared picture of the eye, finds the iris, unrolls it into a rectangle, turns its texture into bits and compares these bits with the bits of other people. Each step is simple to describe. The accuracy of the whole system depends on how carefully each one is implemented, so below I go through them one by one.</p>
+<p><em>This article follows the algorithm step by step. If you first want the overview, including how iris compares with face and fingerprint and whether it is safe, start with <a href="/iris-recognition">what is iris recognition</a>.</em></p>
 
 <h2>1. Capture</h2>
 <p>Iris cameras photograph the eye in near-infrared light, roughly 700–900 nm. Why not in normal light? In visible light a dark brown iris looks almost uniform, and most people in the world have brown eyes. In infrared the same iris shows its crypts, furrows and rings, because melanin absorbs much less infrared than visible light. On top of that, the camera brings its own illumination, so a picture taken in a sunny office and one taken in a dim tent look alike.</p>
