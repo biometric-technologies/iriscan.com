@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://www.iriscan.com/biometric-data-interchange</loc><lastmod>2026-11-06</lastmod></url>
-<url><loc>https://www.iriscan.com/biometrics-identity-verification-system</loc><lastmod>2026-11-06</lastmod></url>
+<url><loc>https://www.iriscan.com/biometrics-identity-verification-system</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.iriscan.com/blog</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.iriscan.com/privacy</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://www.iriscan.com/eula</loc><lastmod>2026-11-06</lastmod></url>
@@ -45,4 +45,5 @@
 <url><loc>https://www.iriscan.com/post/beneficiary-deduplication-iris-guide-ngos</loc><lastmod>2026-11-06</lastmod></url>
 <url><loc>https://www.iriscan.com/iris-scanners</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://www.iriscan.com/post/open-source-biometric-sdk-android-ios-jvm</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://www.iriscan.com/about</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
