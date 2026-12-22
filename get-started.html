@@ -96,6 +96,8 @@
 <input type="hidden" name="from_name" value="iriscan.com">
 <input type="hidden" name="redirect" value="https://www.iriscan.com/get-started?sent=1">
 <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<input type="hidden" name="Came from" id="came-from">
+<input type="hidden" name="Entry page" id="entry-page">
 <label for="in">I am interested in *</label>
 <select id="in" name="Interest" required>
 <option value="" selected disabled>Choose what you need</option>
@@ -177,11 +179,21 @@
 <script src="/assets/consent.js?v=2" defer></script>
 <script>
 (function(){
-  var f=document.getElementById('contact-form'), st=document.getElementById('form-status');
+  var f=document.getElementById('contact-form'), st=document.getElementById('form-status'), T0=Date.now();
+  // Where the inquiry started: the page the form was opened from, and the first page of the visit.
+  function pageOf(u){try{var x=new URL(u);return x.host===location.host?x.pathname+x.search:x.host;}catch(_){return '';}}
+  function sources(){
+    document.getElementById('came-from').value=pageOf(document.referrer)||'direct or unknown';
+    var entry='';try{entry=sessionStorage.getItem('entry')||'';}catch(_){}
+    document.getElementById('entry-page').value=entry||'unknown';
+  }
   var OK='Thank you! Your message has been sent.';
   if(/[?&]sent=1/.test(location.search)){st.textContent=OK;}
   f.addEventListener('submit',function(e){
     e.preventDefault();
+    // A form sent within 3 seconds of opening the page is a bot: show success, send nothing.
+    if(Date.now()-T0<3000){f.reset();st.style.color='';st.textContent=OK;return;}
+    sources();
     var b=f.querySelector('button[type=submit]'); b.disabled=true; st.style.color=''; st.textContent='Sending…';
     var data=Object.fromEntries(new FormData(f)); delete data.redirect;
     fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})

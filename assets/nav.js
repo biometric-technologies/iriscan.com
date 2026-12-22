@@ -16,3 +16,17 @@
   });
   sync();
 })();
+
+/* The first page of this visit, kept in session storage and sent with the contact form,
+   so an inquiry shows where the visitor started. Not a cookie; cleared when the tab is closed. */
+(function () {
+  try {
+    if (sessionStorage.getItem('entry')) return;
+    var from = '';
+    if (document.referrer) {
+      var h = new URL(document.referrer).host;
+      if (h && h !== location.host) from = ' (from ' + h + ')';
+    }
+    sessionStorage.setItem('entry', location.pathname + location.search + from);
+  } catch (e) {}
+})();
